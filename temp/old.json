@@ -1,0 +1,21 @@
+{
+  "_id": { "$oid": "67f8781d721a17919ffd3477" },
+  "eventType": "tab_deactivated",
+  "timestamp": { "$date": { "$numberLong": "1744336925633" } },
+  "sessionId": "agrimrai7_26_1743958224730_p1s9pwgv",
+  "username": "agrimrai7",
+  "problemName": "26",
+  "platform": "leetcode",
+  "keyLogs": [],
+  "ipAddress": "106.219.238.218",
+  "userAgent": "PostmanRuntime/7.43.3",
+  "problemId": "26",
+  "problemTitle": "Add Two Numbers",
+  "fromUrl": "Add Two Numbers - LeetCode",
+  "fromTitle": "External Application",
+  "toUrl": "external_application",
+  "toTitle": "External Application",
+  "createdAt": { "$date": { "$numberLong": "1744336925643" } },
+  "updatedAt": { "$date": { "$numberLong": "1744336925643" } },
+  "__v": { "$numberInt": "0" }
+}

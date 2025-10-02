@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Syntax Sentry</title>
+    <style>
+        body {
+            width: 300px;
+            padding: 15px;
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+        }
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .status-box {
+            padding: 10px;
+            border-radius: 5px;
+            background-color: #f0f0f0;
+            border: 1px solid #ddd;
+        }
+        .status-active {
+            background-color: #ffffff;
+            color: #000000;
+            border: 2px solid #000000;
+        }
+        .status-inactive {
+            background-color: #f0f0f0;
+            color: #666666;
+            border: 1px solid #cccccc;
+        }
+        button {
+            padding: 8px;
+            border: 2px solid #000000;
+            border-radius: 4px;
+            background-color: #ffffff;
+            color: #000000;
+            cursor: pointer;
+            font-weight: bold;
+            transition: all 0.3s ease;
+        }
+        button:hover {
+            background-color: #000000;
+            color: #ffffff;
+        }
+        .stats {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #ffffff;
+            border: 1px solid #000000;
+            border-radius: 4px;
+        }
+        .dashboard-btn {
+            margin-top: 10px;
+            background-color: #000000;
+            color: #ffffff;
+        }
+        .dashboard-btn:hover {
+            background-color: #ffffff;
+            color: #000000;
+        }
+        
+        /* Animation styles */
+        .tracking-animation {
+            display: inline-block;
+            position: relative;
+            width: 16px;
+            height: 16px;
+            margin-left: 8px;
+            vertical-align: middle;
+        }
+        
+        .tracking-animation::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-color: #000000;
+            border-radius: 50%;
+            opacity: 0.3;
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(0.6); opacity: 0.3; }
+            50% { transform: scale(1); opacity: 0.8; }
+            100% { transform: scale(0.6); opacity: 0.3; }
+        }
+        
+        .hidden {
+            display: none;
+        }
+        
+        .message-box {
+            padding: 15px;
+            background-color: #f9f9f9;
+            border: 1px dashed #cccccc;
+            border-radius: 4px;
+            text-align: center;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Syntax Sentry</h2>
+        <div id="status" class="status-box">
+            Checking status...
+        </div>
+        
+        <div id="messageBox" class="message-box hidden">
+            Please navigate to a leetcode.com/problems/ page to activate tracking.
+        </div>
+        
+        <div id="sessionInfoContainer" class="stats">
+            <p>Current Session: <span id="trackingIndicator" class="tracking-animation hidden"></span></p>
+            <div id="sessionInfo">Loading...</div>
+            <p>Statistics:</p>
+            <div id="statistics">Loading...</div>
+        </div>
+        
+        <p>Check real time analytics</p>
+        <button id="dashboardBtn" class="dashboard-btn">Open Dashboard</button>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html> 

@@ -1,0 +1,61 @@
+{
+  "manifest_version": 3,
+  "name": "Syntax Sentry",
+  "version": "1.1.0",
+  "description": "Track coding activity on programming problem websites",
+  "icons": {
+    "16": "icons/favicon-16x16.png",
+    "32": "icons/favicon-32x32.png",
+    "48": "icons/favicon-48x48.png"
+    },
+  "action": {
+    "default_icon": {
+      "16": "icons/favicon-16x16.png",
+      "32": "icons/favicon-32x32.png",
+      "48": "icons/favicon-48x48.png"
+    },
+
+    "default_popup": "popup/popup.html"
+  },
+  "permissions": ["storage", "tabs", "activeTab"],
+  "host_permissions": [
+    "*://*.leetcode.com/*",
+    "*://*.hackerrank.com/*",
+    "*://*.codeforces.com/*",
+    "https://extension-web-mu.vercel.app/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.leetcode.com/problems/*",
+        "*://*.hackerrank.com/challenges/*",
+        "*://*.codeforces.com/problemset/problem/*"
+      ],
+      "js": [
+        "config.js",
+        "services/apiService.js",
+        "services/sessionManager.js",
+        "content/trackers/keyLogger.js",
+        "content/trackers/mouseTracker.js",
+        "content/trackers/copyPasteTracker.js",
+        "content/trackers/submissionTracker.js",
+        "content/content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "icons/favicon-16x16.png",
+        "icons/favicon-32x32.png",
+        "icons/favicon-48x48.png"
+
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

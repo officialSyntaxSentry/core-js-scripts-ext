@@ -1,0 +1,366 @@
+{
+    "props": {
+        "pageProps": {
+            "isRobotVisit": false,
+            "isMobile": false,
+            "dehydratedState": {
+                "mutations": [],
+                "queries": [{
+                            "state": {
+                                "data": {
+                                    "userStatus": {
+                                        "userId": 14552389,
+                                        "isSignedIn": true,
+                                        "isMockUser": false,
+                                        "isPremium": false,
+                                        "isVerified": true,
+                                        "username": "agrimrai7",
+                                        "realName": "Agrim Rai",
+                                        "avatar": "https://assets.leetcode.com/users/agrimraicoding/avatar_1729747396.png",
+                                        "isAdmin": false,
+                                        "isSuperuser": false,
+                                        "permissions": [],
+                                        "isTranslator": false,
+                                        "activeSessionId": 15180543,
+                                        "checkedInToday": true,
+                                        "completedFeatureGuides": ["NEW_IDE_DYNAMIC_LAYOUT_V2"],
+                                        "notificationStatus": {
+                                            "lastModified": 1736443141,
+                                            "numUnread": 6
+                                        }
+                                    }
+                                },
+                                "dataUpdateCount": 1,
+                                "dataUpdatedAt": 1744742947274,
+                                "error": null,
+                                "errorUpdateCount": 0,
+                                "errorUpdatedAt": 0,
+                                "fetchFailureCount": 0,
+                                "fetchFailureReason": null,
+                                "fetchMeta": null,
+                                "isInvalidated": false,
+                                "status": "success",
+                                "fetchStatus": "idle"
+                            },
+                            "queryKey": ["globalData", {}],
+                            "queryHash": "[\"globalData\",{}]"
+                        }, {
+                            "state": {
+                                "data": {
+                                    "languageList": [{
+                                        "id": 0,
+                                        "name": "cpp"
+                                    }, {
+                                        "id": 1,
+                                        "name": "java"
+                                    }, {
+                                        "id": 2,
+                                        "name": "python"
+                                    }, {
+                                        "id": 11,
+                                        "name": "python3"
+                                    }, {
+                                        "id": 3,
+                                        "name": "mysql"
+                                    }, {
+                                        "id": 14,
+                                        "name": "mssql"
+                                    }, {
+                                        "id": 15,
+                                        "name": "oraclesql"
+                                    }, {
+                                        "id": 4,
+                                        "name": "c"
+                                    }, {
+                                        "id": 5,
+                                        "name": "csharp"
+                                    }, {
+                                        "id": 6,
+                                        "name": "javascript"
+                                    }, {
+                                        "id": 20,
+                                        "name": "typescript"
+                                    }, {
+                                        "id": 8,
+                                        "name": "bash"
+                                    }, {
+                                        "id": 19,
+                                        "name": "php"
+                                    }, {
+                                        "id": 9,
+                                        "name": "swift"
+                                    }, {
+                                        "id": 13,
+                                        "name": "kotlin"
+                                    }, {
+                                        "id": 24,
+                                        "name": "dart"
+                                    }, {
+                                        "id": 10,
+                                        "name": "golang"
+                                    }, {
+                                        "id": 7,
+                                        "name": "ruby"
+                                    }, {
+                                        "id": 12,
+                                        "name": "scala"
+                                    }, {
+                                        "id": 18,
+                                        "name": "rust"
+                                    }, {
+                                        "id": 21,
+                                        "name": "racket"
+                                    }, {
+                                        "id": 22,
+                                        "name": "erlang"
+                                    }, {
+                                        "id": 23,
+                                        "name": "elixir"
+                                    }, {
+                                        "id": 25,
+                                        "name": "pythondata"
+                                    }, {
+                                        "id": 28,
+                                        "name": "postgresql"
+                                    }],
+                                    "submittableLanguageList": [{
+                                        "id": 0,
+                                        "name": "cpp",
+                                        "verboseName": "C++"
+                                    }, {
+                                        "id": 1,
+                                        "name": "java",
+                                        "verboseName": "Java"
+                                    }, {
+                                        "id": 2,
+                                        "name": "python",
+                                        "verboseName": "Python"
+                                    }, {
+                                        "id": 11,
+                                        "name": "python3",
+                                        "verboseName": "Python3"
+                                    }, {
+                                        "id": 3,
+                                        "name": "mysql",
+                                        "verboseName": "MySQL"
+                                    }, {
+                                        "id": 14,
+                                        "name": "mssql",
+                                        "verboseName": "MS SQL Server"
+                                    }, {
+                                        "id": 15,
+                                        "name": "oraclesql",
+                                        "verboseName": "Oracle"
+                                    }, {
+                                        "id": 4,
+                                        "name": "c",
+                                        "verboseName": "C"
+                                    }, {
+                                        "id": 5,
+                                        "name": "csharp",
+                                        "verboseName": "C#"
+                                    }, {
+                                        "id": 6,
+                                        "name": "javascript",
+                                        "verboseName": "JavaScript"
+                                    }, {
+                                        "id": 20,
+                                        "name": "typescript",
+                                        "verboseName": "TypeScript"
+                                    }, {
+                                        "id": 8,
+                                        "name": "bash",
+                                        "verboseName": "Bash"
+                                    }, {
+                                        "id": 19,
+                                        "name": "php",
+                                        "verboseName": "PHP"
+                                    }, {
+                                        "id": 9,
+                                        "name": "swift",
+                                        "verboseName": "Swift"
+                                    }, {
+                                        "id": 13,
+                                        "name": "kotlin",
+                                        "verboseName": "Kotlin"
+                                    }, {
+                                        "id": 24,
+                                        "name": "dart",
+                                        "verboseName": "Dart"
+                                    }, {
+                                        "id": 10,
+                                        "name": "golang",
+                                        "verboseName": "Go"
+                                    }, {
+                                        "id": 7,
+                                        "name": "ruby",
+                                        "verboseName": "Ruby"
+                                    }, {
+                                        "id": 12,
+                                        "name": "scala",
+                                        "verboseName": "Scala"
+                                    }, {
+                                        "id": 18,
+                                        "name": "rust",
+                                        "verboseName": "Rust"
+                                    }, {
+                                        "id": 21,
+                                        "name": "racket",
+                                        "verboseName": "Racket"
+                                    }, {
+                                        "id": 22,
+                                        "name": "erlang",
+                                        "verboseName": "Erlang"
+                                    }, {
+                                        "id": 23,
+                                        "name": "elixir",
+                                        "verboseName": "Elixir"
+                                    }, {
+                                        "id": 25,
+                                        "name": "pythondata",
+                                        "verboseName": "Pandas"
+                                    }, {
+                                        "id": 26,
+                                        "name": "react",
+                                        "verboseName": "React"
+                                    }, {
+                                        "id": 27,
+                                        "name": "vanillajs",
+                                        "verboseName": "Vanilla JS"
+                                    }, {
+                                        "id": 28,
+                                        "name": "postgresql",
+                                        "verboseName": "PostgreSQL"
+                                    }, {
+                                        "id": 29,
+                                        "name": "cangjie",
+                                        "verboseName": "Cangjie"
+                                    }],
+                                    "statusList": [{
+                                        "id": 10,
+                                        "name": "Accepted"
+                                    }, {
+                                        "id": 11,
+                                        "name": "Wrong Answer"
+                                    }, {
+                                        "id": 12,
+                                        "name": "Memory Limit Exceeded"
+                                    }, {
+                                        "id": 13,
+                                        "name": "Output Limit Exceeded"
+                                    }, {
+                                        "id": 14,
+                                        "name": "Time Limit Exceeded"
+                                    }, {
+                                        "id": 15,
+                                        "name": "Runtime Error"
+                                    }, {
+                                        "id": 16,
+                                        "name": "Internal Error"
+                                    }, {
+                                        "id": 20,
+                                        "name": "Compile Error"
+                                    }, {
+                                        "id": 30,
+                                        "name": "Timeout"
+                                    }],
+                                    "questionDiscussionTopic": {
+                                        "id": 2485738,
+                                        "commentCount": 1308,
+                                        "topLevelCommentCount": 830
+                                    },
+                                    "ugcArticleOfficialSolutionArticle": {
+                                        "uuid": "749p36Ps",
+                                        "chargeType": "VIDEO_PREMIUM",
+                                        "canSee": true,
+                                        "hasVideoArticle": true
+                                    },
+                                    "question": {
+                                        "title": "Add Two Numbers",
+                                        "titleSlug": "add-two-numbers",
+                                        "questionId": "2",
+                                        "questionFrontendId": "2",
+                                        "questionTitle": "Add Two Numbers",
+                                        "translatedTitle": null,
+                                        "content": "\u003cp\u003eYou are given two \u003cstrong\u003enon-empty\u003c/strong\u003e linked lists representing two non-negative integers. The digits are stored in \u003cstrong\u003ereverse order\u003c/strong\u003e, and each of their nodes contains a single digit. Add the two numbers and return the sum\u0026nbsp;as a linked list.\u003c/p\u003e\n\n\u003cp\u003eYou may assume the two numbers do not contain any leading zero, except the number 0 itself.\u003c/p\u003e\n\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003cp\u003e\u003cstrong class=\"example\"\u003eExample 1:\u003c/strong\u003e\u003c/p\u003e\n\u003cimg alt=\"\" src=\"https://assets.leetcode.com/uploads/2020/10/02/addtwonumber1.jpg\" style=\"width: 483px; height: 342px;\" /\u003e\n\u003cpre\u003e\n\u003cstrong\u003eInput:\u003c/strong\u003e l1 = [2,4,3], l2 = [5,6,4]\n\u003cstrong\u003eOutput:\u003c/strong\u003e [7,0,8]\n\u003cstrong\u003eExplanation:\u003c/strong\u003e 342 + 465 = 807.\n\u003c/pre\u003e\n\n\u003cp\u003e\u003cstrong class=\"example\"\u003eExample 2:\u003c/strong\u003e\u003c/p\u003e\n\n\u003cpre\u003e\n\u003cstrong\u003eInput:\u003c/strong\u003e l1 = [0], l2 = [0]\n\u003cstrong\u003eOutput:\u003c/strong\u003e [0]\n\u003c/pre\u003e\n\n\u003cp\u003e\u003cstrong class=\"example\"\u003eExample 3:\u003c/strong\u003e\u003c/p\u003e\n\n\u003cpre\u003e\n\u003cstrong\u003eInput:\u003c/strong\u003e l1 = [9,9,9,9,9,9,9], l2 = [9,9,9,9]\n\u003cstrong\u003eOutput:\u003c/strong\u003e [8,9,9,9,0,0,0,1]\n\u003c/pre\u003e\n\n\u003cp\u003e\u0026nbsp;\u003c/p\u003e\n\u003cp\u003e\u003cstrong\u003eConstraints:\u003c/strong\u003e\u003c/p\u003e\n\n\u003cul\u003e\n\t\u003cli\u003eThe number of nodes in each linked list is in the range \u003ccode\u003e[1, 100]\u003c/code\u003e.\u003c/li\u003e\n\t\u003cli\u003e\u003ccode\u003e0 \u0026lt;= Node.val \u0026lt;= 9\u003c/code\u003e\u003c/li\u003e\n\t\u003cli\u003eIt is guaranteed that the list represents a number that does not have leading zeros.\u003c/li\u003e\n\u003c/ul\u003e\n",
+                                        "translatedContent": null,
+                                        "categoryTitle": "Algorithms",
+                                        "difficulty": "Medium",
+                                        "stats": "{\"totalAccepted\": \"5.6M\", \"totalSubmission\": \"12.3M\", \"totalAcceptedRaw\": 5617126, \"totalSubmissionRaw\": 12277673, \"acRate\": \"45.8%\"}",
+                                        "companyTagStatsV2": null,
+                                        "topicTags": [{
+                                            "name": "Linked List",
+                                            "slug": "linked-list",
+                                            "translatedName": null
+                                        }, {
+                                            "name": "Math",
+                                            "slug": "math",
+                                            "translatedName": null
+                                        }, {
+                                            "name": "Recursion",
+                                            "slug": "recursion",
+                                            "translatedName": null
+                                        }],
+                                        "similarQuestionList": [{
+                                            "difficulty": "Medium",
+                                            "titleSlug": "multiply-strings",
+                                            "title": "Multiply Strings",
+                                            "translatedTitle": null,
+                                            "isPaidOnly": false
+                                        }, {
+                                            "difficulty": "Easy",
+                                            "titleSlug": "add-binary",
+                                            "title": "Add Binary",
+                                            "translatedTitle": null,
+                                            "isPaidOnly": false
+                                        }, {
+                                            "difficulty": "Medium",
+                                            "titleSlug": "sum-of-two-integers",
+                                            "title": "Sum of Two Integers",
+                                            "translatedTitle": null,
+                                            "isPaidOnly": false
+                                        }, {
+                                            "difficulty": "Easy",
+                                            "titleSlug": "add-strings",
+                                            "title": "Add Strings",
+                                            "translatedTitle": null,
+                                            "isPaidOnly": false
+                                        }, {
+                                            "difficulty": "Medium",
+                                            "titleSlug": "add-two-numbers-ii",
+                                            "title": "Add Two Numbers II",
+                                            "translatedTitle": null,
+                                            "isPaidOnly": false
+                                        }, {
+                                            "difficulty": "Easy",
+                                            "titleSlug": "add-to-array-form-of-integer",
+                                            "title": "Add to Array-Form of Integer",
+                                            "translatedTitle": null,
+                                            "isPaidOnly": false
+                                        }, {
+                                            "difficulty": "Medium",
+                                            "titleSlug": "add-two-polynomials-represented-as-linked-lists",
+                                            "title": "Add Two Polynomials Represented as Linked Lists",
+                                            "translatedTitle": null,
+                                            "isPaidOnly": true
+                                        }, {
+                                            "difficulty": "Medium",
+                                            "titleSlug": "double-a-number-represented-as-a-linked-list",
+                                            "title": "Double a Number Represented as a Linked List",
+                                            "translatedTitle": null,
+                                            "isPaidOnly": false
+                                        }],
+                                        "mysqlSchemas": [],
+                                        "dataSchemas": [],
+                                        "frontendPreviews": "{}",
+                                        "likes": 33266,
+                                        "dislikes": 6687,
+                                        "isPaidOnly": false,
+                                        "status": "notac",
+                                        "canSeeQuestion": true,
+                                        "enableTestMode": false,
+                                        "metaData": "{\r\n  \"name\": \"addTwoNumbers\",\r\n  \"params\": [\r\n    {\r\n      \"name\": \"l1\",\r\n      \"type\": \"ListNode\",\r\n      \"dealloc\": false\r\n    },\r\n    {\r\n      \"name\": \"l2\",\r\n      \"type\": \"ListNode\",\r\n      \"dealloc\": false\r\n    }\r\n  ],\r\n  \"return\": {\r\n    \"type\": \"ListNode\",\r\n    \"dealloc\": true\r\n  }\r\n}",
+                                        "enableRunCode": true,
+                                        "enableSubmit": true,
+                                        "enableDebugger": true,
+                                        "envInfo": "{\"cpp\": [\"C++\", \"\u003cp\u003eCompiled with \u003ccode\u003e clang 19 \u003c/code\u003e using the latest C++ 23 standard, and \u003ccode\u003elibstdc++\u003c/code\u003e provided by GCC 14.\u003c/p\u003e\\r\\n\\r\\n\u003cp\u003eYour code is compiled with level two optimization (\u003ccode\u003e-O2\u003c/code\u003e). \u003ca href=\\\"https://github.com/google/sanitizers/wiki/AddressSanitizer\\\" target=\\\"_blank\\\"\u003eAddressSanitizer\u003c/a\u003e is also enabled to help detect out-of-bounds and use-after-free bugs.\u003c/p\u003e\\r\\n\\r\\n\u003cp\u003eMost standard library headers are already included automatically for your convenience.\u003c/p\u003e\"], \"java\": [\"Java\", \"\u003cp\u003e\u003ccode\u003eOpenJDK 21\u003c/code\u003e. Using compile arguments: \u003ccode\u003e--enable-preview --release 21\u003c/code\u003e\u003c/p\u003e\\r\\n\\r\\n\u003cp\u003eMost standard library headers are already included automatically for your convenience.\u003c/p\u003e\\r\\n\u003cp\u003eIncludes \u003ccode\u003ePair\u003c/code\u003e class from https://docs.oracle.com/javase/8/javafx/api/javafx/util/Pair.html.\u003c/p\u003e\"], \"python\": [\"Python\", \"\u003cp\u003e\u003ccode\u003ePython 2.7.18\u003c/code\u003e.\u003c/p\u003e\\r\\n\\r\\n\u003cp\u003eMost libraries are already imported automatically for your convenience, such as \u003ca href=\\\"https://docs.python.org/2/library/array.html\\\" target=\\\"_blank\\\"\u003earray\u003c/a\u003e, \u003ca href=\\\"https://docs.python.org/2/library/bisect.html\\\" target=\\\"_blank\\\"\u003ebisect\u003c/a\u003e, \u003ca href=\\\"https://docs.python.org/2/library/collections.html\\\" target=\\\"_blank\\\"\u003ecollections\u003c/a\u003e. If you need more libraries, you can import it yourself.\u003c/p\u003e\\r\\n\\r\\n\u003cp\u003eFor Map/TreeMap data structure, you may use \u003ca href=\\\"http://www.grantjenks.com/docs/sortedcontainers/\\\" target=\\\"_blank\\\"\u003esortedcontainers\u003c/a\u003e library.\u003c/p\u003e\\r\\n\\r\\n\u003cp\u003eNote that Python 2.7 \u003ca href=\\\"https://www.python.org/dev/peps/pep-0373/\\\" target=\\\"_blank\\\"\u003eis no…

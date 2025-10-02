@@ -1,0 +1,44 @@
+{
+  "_id": { "$oid": "67fea847a92f3f31639b5537" },
+  "eventType": "tab_deactivated",
+  "timestamp": { "$date": { "$numberLong": "1744742471498" } },
+  "sessionId": "agrimrai7_3sum_1744742424837_2i4ryf",
+  "username": "agrimrai7",
+  "platform": "leetcode",
+  "keyLogs": [],
+  "ipAddress": "223.237.1.112",
+  "userAgent": "Mozilla/5.0 (Linux; Android 6.0; Nexus 5 Build/MRA58N) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Mobile Safari/537.36",
+  "createdAt": { "$date": { "$numberLong": "1744742424837" } },
+  "fromUrl": "https://leetcode.com/problems/3sum/submissions/1607860587/",
+  "fromTitle": "3Sum - LeetCode",
+  "toUrl": "https://extension-web-mu.vercel.app/dashboard",
+  "toTitle": "Syntax Sentry - Code Analysis Platform",
+  "problemSlug": "3sum",
+  "problemTitle": "3Sum",
+  "problemId": { "$numberInt": "15" },
+  "lastActivity": { "$numberDouble": "1744742471505.0" },
+  "url": "https://leetcode.com/problems/3sum/submissions/1607860587/",
+  "_requestId": "req_1744742471509_r8sgac",
+  "updatedAt": { "$date": { "$numberLong": "1744742424837" } },
+  "__v": { "$numberInt": "0" }
+}
+
+
+{
+    eventType: 'tab_deactivated',
+    fromUrl: 'https://leetcode.com/problems/3sum/submissions/1607860587/',
+    fromTitle: '3Sum - LeetCode',
+    toUrl: 'https://extension-web-mu.vercel.app/api/airesponse',
+    toTitle: 'extension-web-mu.vercel.app',
+    timestamp: 1744743863742,
+    sessionId: 'agrimrai7_add-two-numbers_1744742951498_0jn6j6',
+    username: 'agrimrai7',
+    problemSlug: 'add-two-numbers',
+    problemTitle: 'Add Two Numbers',
+    problemId: 2,
+    platform: 'leetcode',
+    createdAt: 1744742951497,
+    lastActivity: 1744743863766,
+    url: 'https://leetcode.com/problems/add-two-numbers/',
+    _requestId: 'req_1744743863769_gi5dfr'
+  }
